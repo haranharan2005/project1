@@ -1,0 +1,193 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+}
+.navbar-links{
+      display: flex;
+      column-gap: 20px;
+}
+.navbar-links a{
+
+    text-decoration: none;
+    color: #2a4709;
+}
+.navbar-links  :hover{
+    color: darkgoldenrod;
+    text-decoration: underline;
+}
+
+.navbar-menu-taggle{
+    display: none;
+}
+.side-navbar{
+    background-color: #1d232c;
+    width: 50%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -60%;
+    padding: 20px;
+    color: white;
+    transition: 2s;
+}
+.side-navbar-links{
+      margin-bottom: 30px;
+
+}
+.side-navbar-links a{
+    text-decoration: none;
+    color: white;
+}
+.side-navbar-links a:hover{
+    text-decoration: underline;
+   
+}
+.header{
+    display: flex;
+    justify-content:center ;
+    gap: 50px;
+    padding: 50px;
+}
+.header-button{
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-top: 10px;
+    background-color: #121b07;
+    color: white;
+    border: none;
+}
+.fashion1{
+        width: 200px;
+        height: 250px;
+}
+.service{
+    padding: 20px;
+}
+.service-container-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.service-container-2{
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+    align-items: center;
+}
+.service-container-2 div{
+    background-color: #ccd6e4;
+    border-radius: 10px;
+    padding: 10px
+}
+.new-arraival{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.new-arraival-container{
+    position: relative;
+    flex-basis: 20%;
+    
+}
+.new-arraival-container button{
+    background-color: #121b07;
+    color: white;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    border-radius: 10px;
+    border: none;
+}
+.news{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+.news input{
+    padding: 11px;
+    width: 80vm;
+    margin-bottom: 10px;
+    border: solid black 3px;
+    border-radius: 10px;
+}
+.news button{
+    margin-top: 10px;
+    color: #f2f4f7;
+    background-color: #121b07;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+}
+.footer{
+    margin-top: 20px;
+    padding: 40px;
+    background-color: #121b07;
+    color: white;
+}
+.product-section{
+    margin-top: 20px;
+}
+.product-search{
+    display: none;
+    width: 80%;
+    border: solid black 2px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin: auto;
+  
+}
+.product-search-input{
+      border: none;
+      background-color: transparent;
+      width: 100%;
+    
+}
+.product-search-input:focus{
+    outline: none;
+}
+.products{
+    padding: 20px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.products-box{
+    text-align: center;
+    flex-basis: 20%;
+
+}
+.products-box-img{
+    border-radius: 10px;
+}
+@media screen and (max-width:700px){
+    .navbar-menu-taggle{
+    display: block;
+}
+.navbar-links{
+    display: none;
+}
+.fashion1{
+    display: none;
+}
+.service-container-1{
+    display: none;
+}
+.service-container-2{
+   flex-direction: column;
+}
+}
